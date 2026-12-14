@@ -1,208 +1,175 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="color-scheme" content="light" />
-  <meta name="theme-color" content="#F5F1E6" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6eb">
   <title>Noshkār — نشخوار</title>
-  <meta name="description" content="Noshkār (نشخوار) — music, podcast, and ideas at the intersection of AI, philosophy, and creative synthesis. The Nimeh-Khâb album plus six Farsi singles, with cover art and lyrics." />
-  <meta name="copyright" content="Copyright 2026 Noshkār. All rights reserved." />
-
-  <!-- open graph -->
-  <meta property="og:title" content="Noshkār — نشخوار" />
-  <meta property="og:description" content="Processing ideas until they become something else. The Nimeh-Khâb album plus six Farsi singles." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://noshkar.com/" />
-  <meta property="og:image" content="https://noshkar.com/assets/noshkar.png" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Noshkār — نشخوار" />
-  <meta name="twitter:description" content="Processing ideas until they become something else. The Nimeh-Khâb album plus six Farsi singles." />
-  <meta name="twitter:image" content="https://noshkar.com/assets/noshkar.png" />
-
-  <!-- icons -->
-  <link rel="icon" type="image/png" href="/assets/noshkar.png" />
-  <link rel="apple-touch-icon" href="/assets/noshkar.png" />
-
-  <!-- fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Vazirmatn:wght@400;500;600&display=swap" />
-
-  <link rel="stylesheet" href="/styles/main.css" />
-
-  <!-- canonical -->
-  <link rel="canonical" href="https://noshkar.com/" />
+  <meta content="Noshkār (نشخوار) — music, podcast, and ideas at the intersection of AI, philosophy, and creative synthesis. The Nimeh-Khâb album plus six Farsi singles, with cover art and lyrics." name="description"/>
+  <meta content="Copyright 2026 Noshkār. All rights reserved." name="copyright"/>
+  <meta content="Noshkār — نشخوار" property="og:title"/>
+  <meta content="Processing ideas until they become something else. The Nimeh-Khâb album plus six Farsi singles." property="og:description"/>
+  <meta content="website" property="og:type"/>
+  <meta content="https://noshkar.com/" property="og:url"/>
+  <meta content="https://noshkar.com/assets/noshkar.png" property="og:image"/>
+  <meta content="summary" name="twitter:card"/>
+  <meta content="Noshkār — نشخوار" name="twitter:title"/>
+  <meta content="Processing ideas until they become something else. The Nimeh-Khâb album plus six Farsi singles." name="twitter:description"/>
+  <meta content="https://noshkar.com/assets/noshkar.png" name="twitter:image"/>
+  <link rel="canonical" href="https://noshkar.com/">
+  <link rel="icon" href="/assets/noshkar.png">
+  <link rel="apple-touch-icon" href="/assets/noshkar.png">
+  <link rel="stylesheet" href="/styles/main.css">
 </head>
-<body>
-  <main>
-    <header class="masthead">
-      <img
-        class="masthead__mark"
-        src="/assets/noshkar.png"
-        alt="Noshkār ouroboros — a soft green loop returning on itself"
-        width="56" height="56" decoding="async" />
-      <span class="masthead__label">noshkār · نشخوار</span>
-      <nav class="masthead__nav" aria-label="Page">
-        <a href="#singles">Singles</a>
-        <a href="/nimeh-khab/">Nimeh-Khâb</a>
-      </nav>
-    </header>
-
-    <section class="hero" aria-labelledby="wordmark">
-      <div class="hero__copy">
-        <h1 id="wordmark" class="hero__persian" lang="fa" dir="rtl">نشخوار</h1>
-
-        <p class="hero__roman">
-          <em>Noshkār</em> — rumination, as transformation.
-        </p>
-
-        <p class="hero__tagline">
-          Processing ideas until they become something else.
-        </p>
-
-        <p class="hero__desc">
-          A calm loop of thought. Music, podcast, and written fragments at the
-          intersection of AI, philosophy, and creative synthesis. Raw in,
-          processed, reshaped — the loop continues.
-        </p>
-
-        <div class="hero__actions">
-          <a class="button-link" href="/nimeh-khab/">Album materials</a>
-          <a class="button-link" href="#singles">Recent singles</a>
-        </div>
-
-        <div class="hero__meta" aria-live="polite">
-          <span class="hero__meta-dot" aria-hidden="true"></span>
-          <span>loop in progress · 2026</span>
-        </div>
-
-        <div class="ripple" aria-hidden="true">
-          <svg viewBox="0 0 600 24" preserveAspectRatio="none">
-            <path d="M0 12 Q 30 2, 60 12 T 120 12 T 180 12 T 240 12 T 300 12 T 360 12 T 420 12 T 480 12 T 540 12 T 600 12" />
-          </svg>
-        </div>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast frame">
+    <a href="/" class="brand" aria-label="Noshkār home">
+      <img width="84" height="84" src="/assets/noshkar.png" alt="Noshkār ouroboros — a soft green loop returning on itself">
+      <span lang="fa" dir="rtl">نشخوار</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/nimeh-khab/">Album</a>
+      <a href="/#singles">Singles</a>
+      <a href="/#about">About</a>
+    </nav>
+    <div class="platforms">
+      <a href="https://soundcloud.com/noshkar/sets/nimeh-khab" aria-label="Listen on SoundCloud" target="_blank" rel="noopener external"><svg class="icon soundcloud" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#soundcloud"/></svg></a>
+      <a href="https://www.youtube.com/channel/UCz8dUfphZoHwzWcJUo5f2jw/videos" aria-label="Watch on YouTube" target="_blank" rel="noopener external"><svg class="icon youtube" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#youtube"/></svg></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="sky" aria-labelledby="wordmark">
+      <img class="landscape" src="/assets/alborz.webp" alt="" fetchpriority="high" width="1838" height="856">
+      <div class="frame">
+        <h1 id="wordmark">Noshkār</h1>
+        <p>Processing ideas until they<br>become something else.</p>
+        <a class="action" href="#music"><svg class="icon wave" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#wave"/></svg> Explore music</a>
       </div>
     </section>
-
-    <section class="album-teaser" aria-labelledby="album-teaser-title">
-      <div>
-        <p class="section-kicker">album · out now</p>
-        <h2 id="album-teaser-title">Nimeh-Khâb</h2>
-        <p>
-          Twelve Farsi songs from the edge of sleep — now streaming. Cover art
-          and lyric poems for each song live here.
-        </p>
-        <div class="listen-actions">
-          <a class="button-link" href="/nimeh-khab/">Open album page</a>
-          <a class="button-link" href="https://soundcloud.com/noshkar/sets/nimeh-khab" target="_blank" rel="noopener external">Listen on SoundCloud</a>
-          <a class="button-link" href="https://www.youtube.com/channel/UCz8dUfphZoHwzWcJUo5f2jw/videos" target="_blank" rel="noopener external">Watch on YouTube</a>
+    <section class="feature frame" id="music" aria-labelledby="album-teaser-title">
+      <a href="/nimeh-khab/" aria-label="Open Nimeh-Khâb album">
+        <div class="sleeve">
+          <div class="vinyl" aria-hidden="true"></div>
+          <img src="/assets/nimeh-khab/06-nimeh-khab-cover-1200.jpg" srcset="/assets/nimeh-khab/06-nimeh-khab-cover-480.jpg 480w, /assets/nimeh-khab/06-nimeh-khab-cover-1200.jpg 1200w" sizes="(max-width: 720px) 90vw, 420px" width="1200" height="1200" alt="Cover art for Nimeh-Khāb by Noshkār">
         </div>
-      </div>
-      <a class="album-teaser__art" href="/nimeh-khab/" aria-label="Open Nimeh-Khâb album page">
-        <img src="/assets/nimeh-khab/06-nimeh-khab-cover-480.jpg" alt="Nimeh-Khâb cover art" loading="lazy" decoding="async" />
       </a>
-    </section>
-
-    <section class="singles" id="singles" aria-labelledby="singles-title">
-      <div class="singles__head">
-        <p class="section-kicker">singles · out now</p>
-        <h2 id="singles-title">Recent singles</h2>
-        <p>
-          Six standalone Farsi singles, outside the album — each its own small
-          loop. Cover art and lyrics here; audio on SoundCloud and YouTube.
-        </p>
+      <div class="details">
+        <div class="edition">Album · Out now</div>
+        <h2 id="album-teaser-title">Nimeh-Khâb</h2>
+        <p>Twelve Farsi songs from the edge of sleep — now streaming. Cover art and lyric poems for each song live here.</p>
+        <a href="/nimeh-khab/" class="text-link">Open album page <svg class="icon arrow" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#arrow"/></svg></a>
+        <div class="streams">
+          <a href="https://soundcloud.com/noshkar/sets/nimeh-khab" aria-label="Listen on SoundCloud" target="_blank" rel="noopener external"><svg class="icon soundcloud" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#soundcloud"/></svg>Listen on SoundCloud<svg class="icon external" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#external"/></svg></a>
+          <a href="https://www.youtube.com/channel/UCz8dUfphZoHwzWcJUo5f2jw/videos" aria-label="Watch on YouTube" target="_blank" rel="noopener external"><svg class="icon youtube" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#youtube"/></svg>Watch on YouTube<svg class="icon external" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#external"/></svg></a>
+        </div>
       </div>
-
-      <ul class="track-grid" aria-label="Singles">
+    </section>
+    <section id="singles" class="collection frame" aria-labelledby="singles-title">
+      <div class="tools">
+        <div>
+          <div class="edition">Singles · Out now</div>
+          <h2 id="singles-title">Recent singles</h2>
+          <p>Six standalone Farsi singles, outside the album — each its own small loop. Cover art and lyrics here&#59; audio on SoundCloud and YouTube.</p>
+        </div>
+        <fieldset>
+          <legend class="sr">Display releases as</legend>
+          <label><input type="radio" name="view" value="grid" aria-label="Grid view" checked><svg class="icon grid" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#grid"/></svg></label>
+          <label><input type="radio" name="view" value="list" aria-label="List view"><svg class="icon list" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#list"/></svg></label>
+        </fieldset>
+      </div>
+      <ul class="releases">
         <li>
-          <a class="track-card track-card--link" href="/starlight/">
-            <img src="/assets/singles/starlight-cover-1200.jpg" srcset="/assets/singles/starlight-cover-480.jpg 480w, /assets/singles/starlight-cover-1200.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1040px) 44vw, 29vw" alt="Cover art for Starlight by Noshkār" loading="lazy" decoding="async" />
-            <span class="track-card__body">
-              <span class="track-card__number">single · نشخوار 018</span>
-              <span class="track-card__title">Starlight</span>
-              <span class="track-card__english">Farsi vocal, English name</span>
-            </span>
+          <a href="/starlight/">
+            <img src="/assets/singles/starlight-cover-1200.jpg" srcset="/assets/singles/starlight-cover-480.jpg 480w, /assets/singles/starlight-cover-1200.jpg 1200w" sizes="(max-width: 720px) 90vw, 420px" width="1200" height="1200" alt="Cover art for Starlight by Noshkār" loading="lazy">
+            <div class="name">
+              <span class="catalog">single · <span lang="fa" dir="rtl">نشخوار</span> 018</span>
+              <h3>Starlight</h3>
+              <p>Farsi vocal, English name</p>
+            </div>
+            <svg class="icon arrow" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#arrow"/></svg>
           </a>
         </li>
-
         <li>
-          <a class="track-card track-card--link" href="/nakoneh-pir-beshim/">
-            <img src="/assets/singles/nakoneh-pir-beshim-cover-1200.jpg" srcset="/assets/singles/nakoneh-pir-beshim-cover-480.jpg 480w, /assets/singles/nakoneh-pir-beshim-cover-1200.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1040px) 44vw, 29vw" alt="Cover art for Nakoneh Pir Beshim by Noshkār" loading="lazy" decoding="async" />
-            <span class="track-card__body">
-              <span class="track-card__number">single · نشخوار 017</span>
-              <span class="track-card__title">Nakoneh Pir Beshim</span>
-              <span class="track-card__persian" lang="fa" dir="rtl">نکنه پیر بشیم</span>
-              <span class="track-card__english">What If We Grow Old</span>
-            </span>
+          <a href="/nakoneh-pir-beshim/">
+            <img src="/assets/singles/nakoneh-pir-beshim-cover-1200.jpg" srcset="/assets/singles/nakoneh-pir-beshim-cover-480.jpg 480w, /assets/singles/nakoneh-pir-beshim-cover-1200.jpg 1200w" sizes="(max-width: 720px) 90vw, 420px" width="1200" height="1200" alt="Cover art for Nakoneh Pir Beshim by Noshkār" loading="lazy">
+            <div class="name">
+              <span class="catalog">single · <span lang="fa" dir="rtl">نشخوار</span> 017</span>
+              <h3>Nakoneh Pir Beshim</h3>
+              <p>What If We Grow Old</p>
+            </div>
+            <span lang="fa" dir="rtl">نکنه پیر بشیم</span>
+            <svg class="icon arrow" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#arrow"/></svg>
           </a>
         </li>
-
         <li>
-          <a class="track-card track-card--link" href="/laate-kooche-khalvat/">
-            <img src="/assets/singles/laate-kooche-khalvat-cover-1200.jpg" srcset="/assets/singles/laate-kooche-khalvat-cover-480.jpg 480w, /assets/singles/laate-kooche-khalvat-cover-1200.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1040px) 44vw, 29vw" alt="Cover art for Laate Kooche Khalvat by Noshkār" loading="lazy" decoding="async" />
-            <span class="track-card__body">
-              <span class="track-card__number">single · نشخوار 016</span>
-              <span class="track-card__title">Laate Kooche Khalvat</span>
-              <span class="track-card__persian" lang="fa" dir="rtl">لاتِ کوچه خلوت</span>
-              <span class="track-card__english">Tough Guy of the Empty Alley</span>
-            </span>
+          <a href="/laate-kooche-khalvat/">
+            <img src="/assets/singles/laate-kooche-khalvat-cover-1200.jpg" srcset="/assets/singles/laate-kooche-khalvat-cover-480.jpg 480w, /assets/singles/laate-kooche-khalvat-cover-1200.jpg 1200w" sizes="(max-width: 720px) 90vw, 420px" width="1200" height="1200" alt="Cover art for Laate Kooche Khalvat by Noshkār" loading="lazy">
+            <div class="name">
+              <span class="catalog">single · <span lang="fa" dir="rtl">نشخوار</span> 016</span>
+              <h3>Laate Kooche Khalvat</h3>
+              <p>Tough Guy of the Empty Alley</p>
+            </div>
+            <span lang="fa" dir="rtl">لاتِ کوچه خلوت</span>
+            <svg class="icon arrow" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#arrow"/></svg>
           </a>
         </li>
-
         <li>
-          <a class="track-card track-card--link" href="/baghlavayi/">
-            <img src="/assets/singles/baghlavayi-cover-1200.jpg" srcset="/assets/singles/baghlavayi-cover-480.jpg 480w, /assets/singles/baghlavayi-cover-1200.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1040px) 44vw, 29vw" alt="Cover art for Baghlavayi by Noshkār" loading="lazy" decoding="async" />
-            <span class="track-card__body">
-              <span class="track-card__number">single · نشخوار 015</span>
-              <span class="track-card__title">Baghlavayi</span>
-              <span class="track-card__persian" lang="fa" dir="rtl">باقلولوایی</span>
-              <span class="track-card__english">You're Baklava</span>
-            </span>
+          <a href="/baghlavayi/">
+            <img src="/assets/singles/baghlavayi-cover-1200.jpg" srcset="/assets/singles/baghlavayi-cover-480.jpg 480w, /assets/singles/baghlavayi-cover-1200.jpg 1200w" sizes="(max-width: 720px) 90vw, 420px" width="1200" height="1200" alt="Cover art for Baghlavayi by Noshkār" loading="lazy">
+            <div class="name">
+              <span class="catalog">single · <span lang="fa" dir="rtl">نشخوار</span> 015</span>
+              <h3>Baghlavayi</h3>
+              <p>You're Baklava</p>
+            </div>
+            <span lang="fa" dir="rtl">باقلولوایی</span>
+            <svg class="icon arrow" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#arrow"/></svg>
           </a>
         </li>
-
         <li>
-          <a class="track-card track-card--link" href="/roshan-bemoon/">
-            <img src="/assets/singles/roshan-bemoon-cover-1200.jpg" srcset="/assets/singles/roshan-bemoon-cover-480.jpg 480w, /assets/singles/roshan-bemoon-cover-1200.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1040px) 44vw, 29vw" alt="Cover art for Roshan Bemoon by Noshkār" loading="lazy" decoding="async" />
-            <span class="track-card__body">
-              <span class="track-card__number">single · نشخوار 014</span>
-              <span class="track-card__title">Roshan Bemoon</span>
-              <span class="track-card__persian" lang="fa" dir="rtl">رُشَنْ بمون</span>
-              <span class="track-card__english">Stay Bright</span>
-            </span>
+          <a href="/roshan-bemoon/">
+            <img src="/assets/singles/roshan-bemoon-cover-1200.jpg" srcset="/assets/singles/roshan-bemoon-cover-480.jpg 480w, /assets/singles/roshan-bemoon-cover-1200.jpg 1200w" sizes="(max-width: 720px) 90vw, 420px" width="1200" height="1200" alt="Cover art for Roshan Bemoon by Noshkār" loading="lazy">
+            <div class="name">
+              <span class="catalog">single · <span lang="fa" dir="rtl">نشخوار</span> 014</span>
+              <h3>Roshan Bemoon</h3>
+              <p>Stay Bright</p>
+            </div>
+            <span lang="fa" dir="rtl">رُشَنْ بمون</span>
+            <svg class="icon arrow" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#arrow"/></svg>
           </a>
         </li>
-
         <li>
-          <a class="track-card track-card--link" href="/moohat/">
-            <img src="/assets/singles/moohat-cover-1200.jpg" srcset="/assets/singles/moohat-cover-480.jpg 480w, /assets/singles/moohat-cover-1200.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1040px) 44vw, 29vw" alt="Cover art for Moohat by Noshkār" loading="lazy" decoding="async" />
-            <span class="track-card__body">
-              <span class="track-card__number">single · نشخوار 013</span>
-              <span class="track-card__title">Moohat</span>
-              <span class="track-card__persian" lang="fa" dir="rtl">موهاتْ</span>
-              <span class="track-card__english">Your Hair</span>
-            </span>
+          <a href="/moohat/">
+            <img src="/assets/singles/moohat-cover-1200.jpg" srcset="/assets/singles/moohat-cover-480.jpg 480w, /assets/singles/moohat-cover-1200.jpg 1200w" sizes="(max-width: 720px) 90vw, 420px" width="1200" height="1200" alt="Cover art for Moohat by Noshkār" loading="lazy">
+            <div class="name">
+              <span class="catalog">single · <span lang="fa" dir="rtl">نشخوار</span> 013</span>
+              <h3>Moohat</h3>
+              <p>Your Hair</p>
+            </div>
+            <span lang="fa" dir="rtl">موهاتْ</span>
+            <svg class="icon arrow" aria-hidden="true" width="22" height="22"><use href="/assets/icons.svg#arrow"/></svg>
           </a>
         </li>
       </ul>
     </section>
+    <section id="about" aria-labelledby="about-title">
+      <div class="frame">
+        <h2 id="about-title">Noshkār — rumination, as transformation.</h2>
+        <div>
+          <p>A calm loop of thought. Music, podcast, and written fragments at the intersection of AI, philosophy, and creative synthesis. Raw in, processed, reshaped — the loop continues.</p>
+          <div class="edition">Loop in progress · 2026</div>
+        </div>
+      </div>
+    </section>
   </main>
-
   <footer>
-    <div class="credits">
-      <span>&copy; 2026 Noshkār</span>
-      <span class="credits__sep">·</span>
-      <a href="https://frankgoortani.com" rel="author">by Frank Goortani</a>
-    </div>
-    <div class="credits">
-      <span>Data sources —</span>
-      <a href="https://getsongbpm.com" target="_blank" rel="noopener external">BPM &amp; key via GetSongBPM</a>
-    </div>
-    <div class="copyright-notice">
-      <span>Copyright 2026 Noshkār. All rights reserved.</span>
-      <span>Lyrics, artwork, and page materials may not be copied, redistributed, or used commercially without written permission.</span>
+    <div class="frame">
+      <div class="credits">
+        <p>© 2026 Noshkār · <a rel="author" href="https://frankgoortani.com">by Frank Goortani</a></p>
+        <p>Data sources — BPM &amp; key via <a href="https://getsongbpm.com">GetSongBPM</a></p>
+      </div>
+      <p>Copyright 2026 Noshkār. All rights reserved.<br>
+        Lyrics, artwork, and page materials may not be copied, redistributed, or used commercially without written permission.</p>
     </div>
   </footer>
 </body>

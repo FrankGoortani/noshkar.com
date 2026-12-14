@@ -9,7 +9,7 @@ Deployed via **GitHub Pages** to [noshkar.com](https://noshkar.com).
 ## Structure
 
 ```
-├── index.html           # landing page (hero, album teaser, singles grid)
+├── index.html           # homepage (music, singles, about)
 ├── nimeh-khab/          # album page + per-song lyric pages
 ├── moohat/              # single · نشخوار 013
 ├── roshan-bemoon/       # single · نشخوار 014
@@ -17,8 +17,11 @@ Deployed via **GitHub Pages** to [noshkar.com](https://noshkar.com).
 ├── laate-kooche-khalvat/ # single · نشخوار 016
 ├── nakoneh-pir-beshim/  # single · نشخوار 017
 ├── starlight/           # single · نشخوار 018
-├── styles/main.css      # brand tokens + layout
+├── styles/main.css      # shared typography, layout and view controls
 ├── assets/noshkar.png   # primary ouroboros mark (also used for favicon / OG)
+├── assets/alborz.webp   # homepage panorama
+├── assets/icons.svg     # shared SVG symbols
+├── assets/fonts/        # local variable fonts and licenses
 ├── assets/singles/      # single cover art (480 / 1200 jpg)
 ├── assets/nimeh-khab/   # album cover art
 ├── CNAME                # tells GitHub Pages the custom domain
@@ -29,7 +32,7 @@ Deployed via **GitHub Pages** to [noshkar.com](https://noshkar.com).
 Each single page is self-contained static HTML: cover art, catalog number,
 Persian + Latin title, SoundCloud/YouTube links, and the full lyric in RTL.
 
-The brand system, guidelines, and design tokens live in a separate private repo: `noshkhar` (project deck). This repo holds only the public-facing landing implementation.
+The brand system, guidelines, and design tokens live in a separate private repo: `noshkhar` (project deck). This repo holds the public site. See [PRODUCT.md](PRODUCT.md) and [DESIGN.md](DESIGN.md) for the site brief and design notes.
 
 ---
 
@@ -97,6 +100,10 @@ The `CNAME` file in this repo already tells Pages about the custom domain; the s
 ---
 
 ## Attribution
+
+The Alborz panorama was generated for this site. The album and single covers are the original release artwork. The vinyl is a CSS illustration.
+
+Fraunces, DM Sans and Vazirmatn are self-hosted from Fontsource. Their SIL Open Font Licenses are in `assets/fonts/`. The SoundCloud and YouTube symbols come from [Simple Icons](https://simpleicons.org/) (CC0).
 
 [GetSongBPM](https://getsongbpm.com) — BPM and key data. Required attribution per their API terms.
 
