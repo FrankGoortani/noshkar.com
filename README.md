@@ -17,6 +17,7 @@ Deployed via **GitHub Pages** to [noshkar.com](https://noshkar.com).
 ├── laate-kooche-khalvat/ # single · نشخوار 016
 ├── nakoneh-pir-beshim/  # single · نشخوار 017
 ├── starlight/           # single · نشخوار 018
+├── halam-khoobeh/       # single · نشخوار 023
 ├── styles/main.css      # shared typography, layout and view controls
 ├── robots.txt, sitemap.xml, llms.txt  # update when a release page is added
 ├── assets/analytics.js  # Umami loader; every page includes it in <head>
