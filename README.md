@@ -18,6 +18,8 @@ Deployed via **GitHub Pages** to [noshkar.com](https://noshkar.com).
 ├── nakoneh-pir-beshim/  # single · نشخوار 017
 ├── starlight/           # single · نشخوار 018
 ├── styles/main.css      # shared typography, layout and view controls
+├── robots.txt, sitemap.xml, llms.txt  # update when a release page is added
+├── assets/analytics.js  # Umami loader; every page includes it in <head>
 ├── assets/noshkar.png   # primary ouroboros mark (also used for favicon / OG)
 ├── assets/alborz.webp   # homepage panorama
 ├── assets/icons.svg     # shared SVG symbols
@@ -96,6 +98,15 @@ In the repo, go to `Settings → Pages`:
 4. Enforce HTTPS: on (enable after DNS verifies — usually within an hour)
 
 The `CNAME` file in this repo already tells Pages about the custom domain; the settings UI is the mirror of that file.
+
+---
+
+### Adding a release page
+
+1. Include `<script defer src="/assets/analytics.js"></script>` in the page's `<head>`.
+2. Add its URL to `sitemap.xml` and `llms.txt`.
+
+A push that changes HTML or the sitemap also notifies Bing and Yandex (`.github/workflows/indexnow.yml`).
 
 ---
 
