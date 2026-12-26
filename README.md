@@ -106,6 +106,7 @@ The `CNAME` file in this repo already tells Pages about the custom domain; the s
 
 1. Include `<script defer src="/assets/analytics.js"></script>` in the page's `<head>`.
 2. Add its URL to `sitemap.xml` and `llms.txt`.
+3. Copy the `<iframe class="player">` line from another single and change the SoundCloud URL and title.
 
 A push that changes HTML or the sitemap also notifies Bing and Yandex (`.github/workflows/indexnow.yml`).
 
